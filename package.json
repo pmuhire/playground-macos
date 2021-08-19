@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "craco start",
-    "build": "craco build",
+    "dev": "node init && craco start",
+    "build": "node init && craco build",
     "test": "craco test",
     "eject": "react-scripts eject",
     "lint": "eslint --ext .js,.ts,.tsx ./"
@@ -16,7 +16,7 @@
   },
   "lint-staged": {
     "*.{js}": [
-      "eslint --fix --ext .js ./"
+      "eslint --ext .js,.ts,.tsx ./"
     ],
     "package.json": [
       "sort-package-json"
