@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "build": "tsc && vite build",
-    "dev": "vite",
+    "build": "node init && tsc && vite build",
+    "dev": "node init && vite",
     "lint": "eslint --ext .js,.ts,.tsx ./",
     "prepare": "husky install",
     "serve": "vite preview"
